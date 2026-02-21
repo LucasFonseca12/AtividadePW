@@ -1,0 +1,23 @@
+.novoProduto {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  flex-wrap: wrap;
+  padding-bottom: 0.2rem;
+  border-bottom: 1px solid #b1afaf;
+}
+
+.campo {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  flex-wrap: wrap;
+}
+table {
+    border-collapse: collapse;
+}
+th, td {
+    border: 1.5px solid black;
+    padding: 10px;
+    text-align: center;
+}

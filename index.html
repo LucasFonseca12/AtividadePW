@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Array de Objetos</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+	<div class="cadastrar">
+		<h2>Cadastro de Produtos (Array de Objetos)</h2>
+
+		<div class="novoProduto">
+			<p class="texto">Produto: </p>
+			<input id="entrada" placeholder="Ex: Mouse" required>
+
+
+			<p class="texto">Preço (R$): </p>
+			<input id="valor" placeholder="Ex: 99.90" required>
+
+			<p class="texto">Quantidade: </p>
+			<input id="qtd" placeholder="Ex: 2" required>
+
+			<button onclick='adicionar()'>Adicionar produto</button>
+			<button onclick='listar()'>Listar produtos</button>
+			<button onclick='resumir()'>Resumo</button>
+			<button onclick='limpar()'>Limpar tudo</button>
+		</div>
+
+		<div class="remover">
+			<h3>Remover por índice</h3>
+			<div class="campo">
+				<input id="remover" placeholder="Ex: 0">
+				<button onclick='remover()'>Remover</button>
+			</div>
+		</div>
+
+		<h3 id="titResumo"></h3>
+		<p id="add"></p>
+		<table id="tab"></table>
+
+
+		<script src="index.js"></script>
+</body>
+<html>
