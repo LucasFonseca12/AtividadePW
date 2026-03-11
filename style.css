@@ -1,23 +1,135 @@
+* {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+
+.tituloContainer {
+  text-align: center;
+  margin: 2.5rem;
+}
+
+.tituloContainer h2 {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.cadastroContainer {
+  align-items: center;
+  justify-content: center;
+  background-color: #262626;
+  max-width: fit-content;
+  height: auto;
+  border-radius: 1rem;
+  padding: 2rem;
+}
+
+
 .novoProduto {
   display: flex;
   align-items: center;
   gap: 0.25rem;
   flex-wrap: wrap;
-  padding-bottom: 0.2rem;
-  border-bottom: 1px solid #b1afaf;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #F2F2F2;
 }
+
 
 .campo {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 0.25rem;
   flex-wrap: wrap;
 }
-table {
-    border-collapse: collapse;
+
+.campo label {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #F2F2F2;
+  gap: 0.5rem;
 }
-th, td {
-    border: 1.5px solid black;
-    padding: 10px;
-    text-align: center;
+
+.campo input {
+  padding: 0.25rem;
+  border: 1px solid #ccc;
+  border-radius: 0.3rem;
+  transition: 0.3s;
+}
+
+button {
+  padding: 0.25rem;
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+  transition: 0.3s;
+  background-color: #2196F3;
+  color: #F2F2F2;
+  font-size: 0.75rem 1rem;
+  font-weight: 500;
+}
+
+.botaoNovo {
+  margin-left: 1rem;
+}
+
+.remover {
+  margin-top: 1rem;
+}
+
+.remover .campo {
+  justify-content: flex-start;
+  align-items: center;
+}
+
+
+.remover h3 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #F2F2F2;
+  margin-bottom: 1rem;
+}
+
+#saida p {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #F2F2F2;
+  margin-top: 0.5rem;
+}
+
+#saida h3 {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #F2F2F2;
+  margin: 1rem 0 0.5rem 0;
+}
+
+#saida table {
+  border-collapse: collapse;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+#saida th,
+td {
+  border: 1.5px solid #262626;
+  padding: 10px;
+  text-align: center;
+}
+
+#saida th {
+  background-color: #2196F3;
+  color: #F2F2F2;
+}
+
+#saida td {
+  background-color: #F2F2F2;
+  color: #262626;
 }
